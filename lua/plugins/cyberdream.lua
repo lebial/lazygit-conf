@@ -1,0 +1,26 @@
+return {}
+-- return {
+--
+--   {
+--     "scottmckendry/cyberdream.nvim",
+--     laszy = false,
+--     priority = 1000,
+--     config = function()
+--       local fm = require("cyberdream")
+--       fm.setup({
+--         variant = "default",
+--         transparent = true,
+--         saturation = 1,
+--         italic_comments = true,
+--       })
+--
+--       vim.cmd.colorscheme("cyberdream")
+--     end,
+--   },
+--   {
+--     "LazyVim/LazyVim",
+--     opts = {
+--       colorscheme = "cyberdream",
+--     },
+--   },
+-- }
